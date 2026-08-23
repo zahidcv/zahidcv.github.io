@@ -88,7 +88,7 @@ export function Navbar() {
         </nav>
 
         <div className="hidden items-center gap-2 md:flex">
-          <LanguageSelect />
+          {/*<LanguageSelect />*/}
           <ThemeToggle />
         </div>
 
