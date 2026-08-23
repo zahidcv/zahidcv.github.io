@@ -1,5 +1,5 @@
 import type { ComponentType, SVGProps } from "react"
-import { GraduationCapIcon, MailIcon } from "lucide-react"
+import { Camera, GraduationCapIcon, MailIcon } from "lucide-react"
 
 import type { SocialLink } from "@/data/social-links"
 
@@ -63,4 +63,5 @@ export const SOCIAL_ICONS: Record<SocialLink["icon"], ComponentType<SVGProps<SVG
   twitter: TwitterIcon,
   github: GithubIcon,
   linkedin: LinkedinIcon,
+  fivehundredpx: Camera,
 }

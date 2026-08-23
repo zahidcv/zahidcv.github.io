@@ -1,6 +1,6 @@
 export type SocialLink = {
   href: string
-  icon: "mail" | "scholar" | "twitter" | "github" | "linkedin"
+  icon: "mail" | "scholar" | "twitter" | "github" | "linkedin" | "fivehundredpx"
   label: string
 }
 
@@ -30,4 +30,9 @@ export const SOCIAL_LINKS: SocialLink[] = [
     icon: "linkedin",
     label: "linkedin.com/in/zahidcv",
   },
+  {
+    href: "https://500px.com/p/zah1d",
+    icon: "fivehundredpx",
+    label: "500px.com/p/zah1d",
+  }
 ]
