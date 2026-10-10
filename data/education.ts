@@ -8,13 +8,13 @@ export type EducationEntry = {
 }
 
 export const EDUCATION: EducationEntry[] = [
-  // {
-  //   degree: "M.Sc. in XYZ (Incoming Student)",
-  //   institution: "Technische Universität Dortmund",
-  //   location: "Dortmund, Germany",
-  //   date: "Winter Semester 2026/27",
-  //   homepageUrl: "https://www.tu-dortmund.de/en/",
-  // },
+  {
+    degree: "M.Sc. in Automation and Robotics",
+    institution: "Technische Universität Dortmund",
+    location: "Dortmund, Germany",
+    date: "Winter Semester 2026/27 - Current",
+    homepageUrl: "https://www.tu-dortmund.de/en/",
+  },
   {
     degree: "B.Sc. in Computer Science and Engineering",
     institution:
