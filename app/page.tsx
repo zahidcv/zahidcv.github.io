@@ -45,8 +45,9 @@ export default function Home() {
           </h1>
           <p className="text-lg text-primary uppercase">Software Engineer</p>
           <p className="max-w-xl text-muted-foreground text-justify">
-            I’m {SHORT_NAME}, a Software Engineer currently developing software in the telecom industry, with a passion for building reliable, scalable, and meaningful digital solutions.
-            I enjoy exploring modern technologies, solving complex problems, and continuously improving my craft, while developing a growing interest in Data Science and its applications to real-world problems.
+            I’m {SHORT_NAME}, currently pursuing an MSc in Automation and Robotics at TU Dortmund University.
+            I’m particularly interested in Automated driving, Computer Vision and intelligent autonomous systems.
+            I enjoy exploring how AI can enable machines to understand their environment, make decisions, and interact with the real world.
           </p>
 
           <SocialLinks />
