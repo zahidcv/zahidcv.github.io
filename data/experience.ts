@@ -11,7 +11,7 @@ export const EXPERIENCE: ExperienceEntry[] = [
     title: "Software Engineer",
     organization: "Robi Axiata PLC",
     location: "Tejgaon, Dhaka, Bangladesh",
-    date: "Jun 2026 - Present",
+    date: "Jun 2026 - September 2026",
     description: "Developing enterprise applications mostly for Robi Axiata PLC with technologies like Laravel, Next.js, Nest.js, Docker, Kubernetes.",
   },
   {

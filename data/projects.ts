@@ -11,7 +11,7 @@ export const PROJECTS: ProjectEntry[] = [
   {
     title: "Robi Control360",
     technologies: ["Python", "FastAPI", "Next.js", "Postgresql", "Docker", "Kubernetes"],
-    date: "1 Jul 2026 – Current",
+    date: "1 Jul 2026 – September 2026",
     description: "Leading the development of a centralized compliance observation platform for monitoring policy violations, unauthorized access, deprecated technologies, and managing asset and issue tracking of thousands of servers and applications of Robi.",
     href: "https://control360.robi.com.bd",
     hrefLabel: "control360.robi.com.bd",
